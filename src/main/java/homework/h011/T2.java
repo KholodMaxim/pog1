@@ -1,4 +1,6 @@
-class Solution {
+package homework.h011;
+
+public class T2 {
     public int majorityElement(int[] nums) {
         int candidate = 0;
         int count = 0;

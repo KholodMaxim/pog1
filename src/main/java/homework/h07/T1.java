@@ -1,4 +1,9 @@
-class Solution {
+package homework.h07;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class T1 {
     public List<String> fizzBuzz(int n) {
         List<String> answer = new ArrayList<>();
 

@@ -1,4 +1,8 @@
-class Solution {
+package homework.h05;
+
+import java.util.Arrays;
+
+public class T1 {
     public int maxProductDifference(int[] nums) {
         Arrays.sort(nums);
         int n = nums.length;

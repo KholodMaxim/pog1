@@ -1,7 +1,11 @@
-class Solution {
+package homework.h012;
+
+public class T2 {
     public int[] relativeSortArray(int[] arr1, int[] arr2) {
         int[] count = new int[1001];
-        for (int x : arr1) count[x]++;
+        for (int x : arr1) {
+            count[x]++;
+        }
 
         int[] result = new int[arr1.length];
         int idx = 0;

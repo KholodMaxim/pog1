@@ -1,4 +1,9 @@
-class Solution {
+package homework.h09;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class T2 {
     public List<Boolean> kidsWithCandies(int[] candies, int extraCandies) {
         // 1. Знаходимо найбільше число цукерок
         int max = 0;

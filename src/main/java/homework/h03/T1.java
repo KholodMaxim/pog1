@@ -1,4 +1,6 @@
-class Solution {
+package homework.h03;
+
+public class T1 {
     public double average(int[] salary) {
         int min = Integer.MAX_VALUE;
         int max = Integer.MIN_VALUE;

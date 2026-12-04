@@ -1,6 +1,10 @@
-class Solution {
+package homework.h06;
+
+public class T1 {
     public boolean isAnagram(String s, String t) {
-        if (s.length() != t.length()) return false;
+        if (s.length() != t.length()) {
+            return false;
+        }
 
         int[] count = new int[26];
         for (int i = 0; i < s.length(); i++) {
@@ -9,7 +13,9 @@ class Solution {
         }
 
         for (int c : count) {
-            if (c != 0) return false;
+            if (c != 0) {
+                return false;
+            }
         }
         return true;
     }

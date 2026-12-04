@@ -1,4 +1,6 @@
-class Solution {
+package homework.h02;
+
+public class T1 {
     public int addDigits(int num) {
         while (num >= 10) {
             int sum = 0;

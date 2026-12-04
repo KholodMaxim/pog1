@@ -1,4 +1,8 @@
-class Solution {
+package homework.h05;
+
+import java.util.Arrays;
+
+public class T2 {
     public int[] sortedSquares(int[] nums) {
         for (int i = 0; i < nums.length; i++) {
             nums[i] = nums[i] * nums[i];

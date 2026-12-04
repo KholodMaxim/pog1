@@ -1,4 +1,6 @@
-class Solution {
+package homework.h08;
+
+public class T1 {
     public int findMaxConsecutiveOnes(int[] nums) {
         int max = 0;
         int cur = 0;
