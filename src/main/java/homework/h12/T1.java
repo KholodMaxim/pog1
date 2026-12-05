@@ -1,4 +1,4 @@
-package homework.h012;
+package homework.h12;
 
 public class T1 {
   public int heightChecker(int[] heights) {

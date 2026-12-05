@@ -1,4 +1,4 @@
-package homework.h012;
+package homework.h12;
 
 public class T2 {
   public int[] relativeSortArray(int[] arr1, int[] arr2) {

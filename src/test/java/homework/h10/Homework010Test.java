@@ -1,4 +1,4 @@
-package homework.h010;
+package homework.h10;
 
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;

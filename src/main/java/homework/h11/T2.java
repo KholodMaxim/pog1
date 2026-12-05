@@ -1,4 +1,4 @@
-package homework.h011;
+package homework.h11;
 
 public class T2 {
   public int majorityElement(int[] nums) {

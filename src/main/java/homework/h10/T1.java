@@ -1,4 +1,4 @@
-package homework.h010;
+package homework.h10;
 
 public class T1 {
   public char kthCharacter(int k) {
